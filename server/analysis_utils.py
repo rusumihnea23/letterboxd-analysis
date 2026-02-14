@@ -13,7 +13,7 @@ def watchedAnalysis(df,df2):
     stats['newest movie']['year'] = int(df.iloc[df['Year'].argmax()]['Year'])
     
   
-    stats['lowest rated all time'] = df2.sort_values(by=['Rating']).head(5)['Name'].tolist()
+    stats['lowest rated all time'] = df2.sort_values(by=['Rating']).head(6)['Name'].tolist()
     
     last_year = 2025
     

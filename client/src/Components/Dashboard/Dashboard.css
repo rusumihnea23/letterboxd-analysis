@@ -5,7 +5,15 @@
   flex-direction: column;
   gap: 15px;
 }
-img{
+#Limg{
     width:540px;
     height:340px;
+}
+.Colors{
+  color: Red;
+}
+.container{
+  display: flex;
+  justify-content: center;
+   gap: 7px;
 }

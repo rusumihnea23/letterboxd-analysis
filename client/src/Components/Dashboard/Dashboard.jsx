@@ -53,7 +53,7 @@ const DashBoard = () => {
     {! data ? (
     <div className='center'>
 <h1>Get you letterboxd stats!</h1>
-<img src={tutorial} alt="tutorial"></img>
+<img id="Limg" src={tutorial} alt="tutorial"></img>
              
     <input type="file" id="avatar" name="avatar" accept=".zip" onChange={(e)=>{setFile(e.target.files[0])}} />
     <button onClick={handleUpload} disabled={loading}>
